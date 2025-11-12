@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/axelnoel/mlops-tp/src/mlruns/879537628044612685/4fb5b57faeb049d6903f663affa207bd/artifacts
+end_time: 1762954759789
+entry_point_name: ''
+experiment_id: '879537628044612685'
+lifecycle_stage: active
+run_id: 4fb5b57faeb049d6903f663affa207bd
+run_name: LogisticRegression
+run_uuid: 4fb5b57faeb049d6903f663affa207bd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762954757219
+status: 3
+tags: []
+user_id: axelnoel

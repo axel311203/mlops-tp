@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/axelnoel/mlops-tp/src/mlruns/879537628044612685/7dd8ff4505cc4a1ebbd0fc58eb373754/artifacts
+end_time: 1762954761888
+entry_point_name: ''
+experiment_id: '879537628044612685'
+lifecycle_stage: active
+run_id: 7dd8ff4505cc4a1ebbd0fc58eb373754
+run_name: NaiveBayes
+run_uuid: 7dd8ff4505cc4a1ebbd0fc58eb373754
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762954759830
+status: 3
+tags: []
+user_id: axelnoel
