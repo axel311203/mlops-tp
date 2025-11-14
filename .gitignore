@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Data (brutes et dérivées)
+data/*.csv
+data/*.zip
+data/training.1600000.processed.noemoticon.csv
+
+# Modèles & artefacts
+models/*.joblib
+mlruns/
+
+# IDE / OS
+.vscode/
+.DS_Store
