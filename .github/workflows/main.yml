@@ -30,3 +30,9 @@ jobs:
           python src/preprocess.py
           python src/train.py
           python src/evaluate.py
+
+      - name: Upload model artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: models-artifacts
+          path: models/*.joblib
