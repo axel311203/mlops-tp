@@ -1,6 +1,5 @@
 pandas
+numpy
 scikit-learn
 nltk
 mlflow
-pyyaml
-joblib
